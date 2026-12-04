@@ -56,7 +56,7 @@ function App() {
             <a href="https://www.linkedin.com/in/sreelekshmisaju/" className="hover:text-blue-400 transition-colors">
               <Linkedin className="w-6 h-6" />
             </a>
-            <a href="https://github.com/sreelekshmisaju" className="hover:text-gray-400 transition-colors">
+            <a href="https://github.com/sreelekshmisajuk" className="hover:text-gray-400 transition-colors">
               <Github className="w-6 h-6" />
             </a>
             <a href="mailto:sreelekshmisajuk@gmail.com" className="hover:text-red-400 transition-colors">

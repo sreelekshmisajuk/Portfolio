@@ -67,7 +67,7 @@ const Contact: React.FC<ContactProps> = ({ isDarkMode }) => {
                 { icon: Mail, text: 'sreelekshmisajuk@gmail.com', link: 'mailto:sreelekshmisajuk@gmail.com' },
                 { icon: Phone, text: '+91 7012170911', link: 'tel:+917012170911' },
                 { icon: Linkedin, text: 'LinkedIn Profile', link: 'https://www.linkedin.com/in/sreelekshmisaju/' },
-                { icon: Github, text: 'GitHub Profile', link: 'https://github.com/sreelekshmisaju' },
+                { icon: Github, text: 'GitHub Profile', link: 'https://github.com/sreelekshmisajuk' },
               ].map(({ icon: Icon, text, link }, index) => (
                 <a 
                   key={index}

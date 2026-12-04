@@ -22,16 +22,41 @@ const Experience: React.FC<ExperienceProps> = ({ isDarkMode }) => {
               <h3 className="text-2xl font-semibold">Work Experience</h3>
             </div>
             
-            <div className="ml-10 border-l-4 border-blue-400 pl-6 space-y-6 relative">
-              <div className="absolute -left-[14px] top-0 w-5 h-5 bg-blue-500 rounded-full"></div>
-              <h4 className="text-lg font-semibold">Teaching Assistant / AI - IoT Lab in Charge</h4>
-              <p className="text-gray-400">Amrita Vishwa Vidyapeetham, India</p>
-              <p className="text-sm text-gray-500">Jan 2022 - Oct 2022</p>
-              <ul className="mt-3 space-y-2 list-disc list-inside text-gray-300">
-                <li>Conducted hands-on sessions in AI and IoT for over 300 students.</li>
-                <li>Enhanced lab engagement through practical learning experiences.</li>
-                <li>Collaborated on curriculum development and training modules.</li>
-              </ul>
+            <div className="ml-10 border-l-4 border-blue-400 pl-6 space-y-8 relative">
+              <div className="relative">
+                <div className="absolute -left-[38px] top-1 w-5 h-5 bg-blue-500 rounded-full"></div>
+                <h4 className="text-lg font-semibold">AI/ML Project Developer</h4>
+                <p className="text-gray-400">Right Soft Options, Kochi, India</p>
+                <p className="text-sm text-gray-500">Jan 2026 – Apr 2026</p>
+                <ul className="mt-3 space-y-2 list-disc list-inside text-gray-300">
+                  <li>Developed 15+ ML, NLP, RAG and LLM projects from data preprocessing to model evaluation.</li>
+                  <li>Implemented RAG pipelines for document question answering using embeddings and semantic retrieval.</li>
+                  <li>Integrated AI models with Django REST APIs; evaluated models using accuracy, precision, recall and F1-score.</li>
+                  <li>Guided students in writing research papers from their AI/ML projects, covering methodology, evaluation and results.</li>
+                </ul>
+              </div>
+
+              <div className="relative">
+                <div className="absolute -left-[38px] top-1 w-5 h-5 bg-blue-500 rounded-full"></div>
+                <h4 className="text-lg font-semibold">AI Developer</h4>
+                <p className="text-gray-400">Zecser Business LLP, Kochi, India</p>
+                <p className="text-sm text-gray-500">Sep 2025 – Dec 2025</p>
+                <ul className="mt-3 space-y-2 list-disc list-inside text-gray-300">
+                  <li>Built NLP applications for text classification and customer feedback analysis using BERT, RoBERTa and DistilBERT.</li>
+                  <li>Developed a citation-enabled RAG app with transformer embeddings and FAISS; semantic search over 10,000+ chunks.</li>
+                  <li>Integrated AI applications with Flask, Django REST APIs and Streamlit.</li>
+                </ul>
+              </div>
+
+              <div className="relative">
+                <div className="absolute -left-[38px] top-1 w-5 h-5 bg-blue-500 rounded-full"></div>
+                <h4 className="text-lg font-semibold">Teaching Assistant / AI-IoT Lab In-Charge</h4>
+                <p className="text-gray-400">Amrita Vishwa Vidyapeetham, Kerala, India</p>
+                <p className="text-sm text-gray-500">Jan 2022 – Oct 2022</p>
+                <ul className="mt-3 space-y-2 list-disc list-inside text-gray-300">
+                  <li>Conducted AI, ML, and IoT lab sessions for 300+ students, guiding practical implementation of machine learning pipelines and hands-on experiments using Arduino and Raspberry Pi.</li>
+                </ul>
+              </div>
             </div>
           </div>
 
