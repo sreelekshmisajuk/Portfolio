@@ -9,9 +9,8 @@ const About: React.FC<AboutProps> = ({ isDarkMode }) => {
   return (
     <section
       id="about"
-      className={`relative py-20 px-6 lg:px-12 ${
-        isDarkMode ? "bg-gray-950 text-white" : "bg-gray-100 text-gray-800"
-      } transition-colors duration-500`}
+      className={`relative py-20 px-6 lg:px-12 ${isDarkMode ? "bg-gray-950 text-white" : "bg-gray-100 text-gray-800"
+        } transition-colors duration-500`}
     >
       {/* Background Accent */}
       <div
@@ -35,21 +34,16 @@ const About: React.FC<AboutProps> = ({ isDarkMode }) => {
           {/* About Text */}
           <div className="space-y-6">
             <p className="text-lg leading-relaxed">
-              Passion for creativity and innovation drives my work. With expertise in Artificial
-              Intelligence, Machine Learning, and Full-Stack Development, my journey has been fueled by
-              curiosity and a dedication to problem-solving. I specialize in Python, Deep Learning, and
-              building interactive applications that blend technology with user-centric design.
+              Passionate about Artificial Intelligence and innovation, with an M.Tech in Computer Science and Engineering specializing in AI and Machine Learning. Experienced in developing intelligent applications across Machine Learning, Deep Learning, Generative AI, LLMs, Retrieval-Augmented Generation (RAG), and AI Agents, alongside Full-Stack Development using Python.
             </p>
             <p className="text-lg leading-relaxed">
-              My research, featured in IEEE and Springer, reflects my commitment to advancing technology
-              through practical solutions. From developing AI-powered image enhancement models to
-              integrating IoT-driven automation, I thrive on exploring new dimensions of technology.
+              My work spans AI-powered image enhancement, LLM-based applications, RAG pipelines, intelligent AI agents, and IoT-driven automation. With research contributions published in IEEE and Springer, I focus on transforming emerging technologies into practical, scalable, and user-centric solutions.
             </p>
 
             {/* Download Resume Button */}
             <a
-              href="/Sreelekshmi_Resume_v2.pdf"
-              download="/Sreelekshmi_Resume_v2.pdf"
+              href="/Sreelekshmi Saju__Resume.pdf"
+              download="Sreelekshmi_Saju_Resume.pdf"
               className="inline-flex items-center justify-center px-8 py-3 border-2 rounded-lg transition-all duration-300 
               text-blue-600 border-blue-600 hover:bg-blue-50 dark:text-purple-400 dark:border-purple-400 dark:hover:bg-purple-900"
             >

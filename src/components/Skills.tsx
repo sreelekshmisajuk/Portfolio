@@ -12,6 +12,12 @@ import {
   Laptop,
   Container,
   Archive,
+  Sparkles,
+  Bot,
+  Search,
+  Layers,
+  GitBranch,
+  Wrench,
 } from "lucide-react";
 
 interface SkillsProps {
@@ -32,6 +38,36 @@ const Skills: React.FC<SkillsProps> = ({ isDarkMode }) => {
     { name: "Arduino", icon: Terminal },
     { name: "Raspberry Pi", icon: Cpu },
     { name: "Data Structures", icon: Archive },
+    { name: "Generative AI", icon: Sparkles },
+    { name: "LLMs", icon: Brain },
+    { name: "LLM APIs", icon: Server },
+    { name: "AI Agents", icon: Bot },
+    { name: "RAG", icon: Search },
+    { name: "Embeddings", icon: Layers },
+    { name: "Vector Databases", icon: Database },
+    { name: "Retrieval & Evaluation", icon: Search },
+    { name: "TensorFlow", icon: Cpu },
+    { name: "PyTorch", icon: Cpu },
+    { name: "Keras", icon: Layers },
+    { name: "Scikit-learn", icon: Brain },
+    { name: "Pandas", icon: Database },
+    { name: "NumPy", icon: Braces },
+    { name: "OpenCV", icon: Laptop },
+    { name: "SciPy", icon: Terminal },
+    { name: "NLP", icon: Brain },
+    { name: "Data Preprocessing", icon: Layers },
+    { name: "Model Development", icon: Cpu },
+    { name: "Model Training", icon: Cpu },
+    { name: "Django", icon: Server },
+    { name: "FastAPI", icon: Server },
+    { name: "REST APIs", icon: Globe },
+    { name: "AI Model Integration", icon: Bot },
+    { name: "API Integration", icon: Globe },
+    { name: "Jupyter Notebook", icon: Terminal },
+    { name: "VS Code", icon: Code },
+    { name: "Google Colab", icon: Laptop },
+    { name: "Git", icon: GitBranch },
+    { name: "GitHub", icon: GitBranch },
   ];
 
   const softSkills = [
@@ -74,7 +110,10 @@ const Skills: React.FC<SkillsProps> = ({ isDarkMode }) => {
                 Technical Skills
               </h3>
             </div>
-            <div className="flex space-x-8 animate-scroll">
+            <div
+              className="flex space-x-8 animate-scroll"
+              style={{ animationDuration: "140s" }}
+            >
               <div className="flex space-x-8 min-w-max">
                 {[...technicalSkills, ...technicalSkills].map(
                   (skill, index) => (
